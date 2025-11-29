@@ -1,0 +1,16 @@
+package com.arunit;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.core.env.Environment;
+
+public class WelcomeRestController {
+ 
+	@Autowired
+	private Environment env;
+	public  String welcomeRequest() {
+		String property=env.getProperty("server.port");
+		String msg="Welcome to Arunit";
+		return msg;
+		
+	}
+}

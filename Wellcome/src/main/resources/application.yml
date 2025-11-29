@@ -1,0 +1,17 @@
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+
+spring:
+  application:
+    name: Wellcome
+  boot:
+    admin:
+      client:
+        url: http://localhost:8081/
+  eureka:
+    client:
+      serviceUrl:
+        defauultZone: http://localhost:8761/eureka

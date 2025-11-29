@@ -1,0 +1,22 @@
+server:
+ port: 5555
+
+
+spring:
+  application:
+    name: 05-Congig-API
+  cloud:
+    gateway:
+      routes:
+       - id: WelCome-API
+         uri: lb://WELCOME-API
+         predicates:
+         - Path=/welcome
+       - id: Greet-API
+         uri: lb://GREET-API
+         predicates:
+         - Path=/greet
+         
+         
+        
+   

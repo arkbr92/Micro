@@ -1,0 +1,8 @@
+package com.arunit.binding;
+
+public class OrderNum {
+	
+	public static final String TOPIC="aruarunit_order_topic";
+	public static final String HOST= "localhost:9092";
+
+}

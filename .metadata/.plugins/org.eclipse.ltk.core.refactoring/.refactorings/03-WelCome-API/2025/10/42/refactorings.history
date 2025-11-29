@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Extract local variable &apos;property&apos; from expression &apos;env.getProperty(&quot;server.port&quot;)&apos;&#x0D;&#x0A;- Original project: &apos;03-WelCome-API&apos;&#x0D;&#x0A;- Variable name: &apos;property&apos;&#x0D;&#x0A;- Destination method: &apos;in.arunIt.rest.WelcomeRestController.welcome()&apos;&#x0D;&#x0A;- Variable expression: &apos;env.getProperty(&quot;server.port&quot;)&apos;&#x0D;&#x0A;- Replace occurrences of expression with variable" description="Extract local variable &apos;property&apos;" final="false" id="org.eclipse.jdt.ui.extract.temp" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.arunIt.rest{WelcomeRestController.java" name="property" replace="true" selection="452 0" stamp="1760522374536" varType="false" version="1.0"/>
+</session>
