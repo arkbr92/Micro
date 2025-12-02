@@ -1,0 +1,282 @@
+2025-12-02 17:09:49,012 [main] INFO  com.arunit.Application                             - Starting Application using Java 17.0.1 with PID 5836 (E:\SpringBoot\MicroServices\06-loger\target\classes started by Arunkumar B R in E:\SpringBoot\MicroServices\06-loger)
+2025-12-02 17:09:49,014 [main] DEBUG com.arunit.Application                             - Running with Spring Boot v4.0.0, Spring v7.0.1
+2025-12-02 17:09:49,015 [main] INFO  com.arunit.Application                             - No active profile set, falling back to 1 default profile: "default"
+2025-12-02 17:09:49,015 [main] DEBUG o.springframework.boot.SpringApplication           - Loading source class com.arunit.Application
+2025-12-02 17:09:49,078 [main] DEBUG o.s.c.a.AnnotationConfigApplicationContext         - Refreshing org.springframework.context.annotation.AnnotationConfigApplicationContext@1556f2dd
+2025-12-02 17:09:49,111 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.context.annotation.internalConfigurationAnnotationProcessor'
+2025-12-02 17:09:49,129 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory'
+2025-12-02 17:09:49,178 [main] DEBUG o.s.c.a.ClassPathBeanDefinitionScanner             - Identified candidate component class: file [E:\SpringBoot\MicroServices\06-loger\target\classes\com\arunit\service\LoggerService.class]
+2025-12-02 17:09:49,179 [main] DEBUG o.s.c.a.ClassPathBeanDefinitionScanner             - Identified candidate component class: file [E:\SpringBoot\MicroServices\06-loger\target\classes\com\arunit\service\ReportService.class]
+2025-12-02 17:09:49,208 [RMI TCP Connection(2)-127.0.0.1] DEBUG sun.rmi.transport.tcp                              - RMI TCP Connection(2)-127.0.0.1: (port 58136) op = 82
+2025-12-02 17:09:49,208 [RMI TCP Connection(2)-127.0.0.1] DEBUG sun.rmi.transport.tcp                              - RMI TCP Connection(2)-127.0.0.1: (port 58136) op = 80
+2025-12-02 17:09:49,209 [RMI TCP Connection(2)-127.0.0.1] DEBUG sun.rmi.loader                                     - RMI TCP Connection(2)-127.0.0.1: name = "javax.management.ObjectName", codebase = ""
+2025-12-02 17:09:49,209 [RMI TCP Connection(2)-127.0.0.1] DEBUG javax.management.remote.rmi                        - connectionId=rmi://127.0.0.1  1, name=org.springframework.boot:type=Admin,name=SpringApplication, attribute=Ready
+2025-12-02 17:09:49,209 [RMI TCP Connection(2)-127.0.0.1] DEBUG sun.rmi.server.call                                - RMI TCP Connection(2)-127.0.0.1: [127.0.0.1] exception: 
+javax.management.InstanceNotFoundException: org.springframework.boot:type=Admin,name=SpringApplication
+	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.getMBean(DefaultMBeanServerInterceptor.java:1088)
+	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.getAttribute(DefaultMBeanServerInterceptor.java:640)
+	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.getAttribute(JmxMBeanServer.java:679)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doOperation(RMIConnectionImpl.java:1449)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl$PrivilegedOperation.run(RMIConnectionImpl.java:1310)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doPrivilegedOperation(RMIConnectionImpl.java:1405)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.getAttribute(RMIConnectionImpl.java:639)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:587)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:828)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:705)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:704)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2025-12-02 17:09:49,342 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'propertySourcesPlaceholderConfigurer'
+2025-12-02 17:09:49,346 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.context.event.internalEventListenerProcessor'
+2025-12-02 17:09:49,347 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'forceAutoProxyCreatorToUseClassProxying'
+2025-12-02 17:09:49,347 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'bootstrapExecutorAliasPostProcessor'
+2025-12-02 17:09:49,348 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.context.event.internalEventListenerFactory'
+2025-12-02 17:09:49,352 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.context.annotation.internalAutowiredAnnotationProcessor'
+2025-12-02 17:09:49,354 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.context.annotation.internalCommonAnnotationProcessor'
+2025-12-02 17:09:49,357 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor'
+2025-12-02 17:09:49,357 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.context.internalConfigurationPropertiesBinder'
+2025-12-02 17:09:49,358 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.aop.config.internalAutoProxyCreator'
+2025-12-02 17:09:49,371 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.aop.framework.autoproxy.defaultProxyConfig'
+2025-12-02 17:09:49,373 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'applicationTaskExecutor'
+2025-12-02 17:09:49,374 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration'
+2025-12-02 17:09:49,377 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'threadPoolTaskExecutorBuilder'
+2025-12-02 17:09:49,377 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration'
+2025-12-02 17:09:49,378 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties'
+2025-12-02 17:09:49,382 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.context.properties.BoundConfigurationProperties'
+2025-12-02 17:09:49,392 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'threadPoolTaskExecutorBuilder' via factory method to bean named 'spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties'
+2025-12-02 17:09:49,394 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'applicationTaskExecutor' via factory method to bean named 'threadPoolTaskExecutorBuilder'
+2025-12-02 17:09:49,404 [main] DEBUG o.s.s.concurrent.ThreadPoolTaskExecutor            - Initializing ExecutorService 'applicationTaskExecutor'
+2025-12-02 17:09:49,406 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'application'
+2025-12-02 17:09:49,406 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'loggerService'
+2025-12-02 17:09:49,407 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'reportService'
+2025-12-02 17:09:49,408 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.AutoConfigurationPackages'
+2025-12-02 17:09:49,410 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration'
+2025-12-02 17:09:49,413 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.jmx.JmxAutoConfiguration'
+2025-12-02 17:09:49,414 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'spring.jmx-org.springframework.boot.autoconfigure.jmx.JmxProperties'
+2025-12-02 17:09:49,417 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.jmx.JmxAutoConfiguration' via constructor to bean named 'spring.jmx-org.springframework.boot.autoconfigure.jmx.JmxProperties'
+2025-12-02 17:09:49,419 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'mbeanExporter'
+2025-12-02 17:09:49,420 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'objectNamingStrategy'
+2025-12-02 17:09:49,422 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'mbeanExporter' via factory method to bean named 'objectNamingStrategy'
+2025-12-02 17:09:49,422 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'mbeanExporter' via factory method to bean named 'org.springframework.beans.factory.support.DefaultListableBeanFactory@a10c1b5'
+2025-12-02 17:09:49,427 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'mbeanServer'
+2025-12-02 17:09:49,428 [main] DEBUG o.springframework.jmx.support.JmxUtils             - Found MBeanServer: com.sun.jmx.mbeanserver.JmxMBeanServer@3327bd23
+2025-12-02 17:09:49,432 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter'
+2025-12-02 17:09:49,438 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.admin.SpringApplicationAdminJmxAutoConfiguration'
+2025-12-02 17:09:49,438 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'springApplicationAdminRegistrar'
+2025-12-02 17:09:49,439 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'springApplicationAdminRegistrar' via factory method to bean named 'environment'
+2025-12-02 17:09:49,442 [main] DEBUG o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application Admin MBean registered with name 'org.springframework.boot:type=Admin,name=SpringApplication'
+2025-12-02 17:09:49,442 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration'
+2025-12-02 17:09:49,444 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.aop.AopAutoConfiguration'
+2025-12-02 17:09:49,444 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration'
+2025-12-02 17:09:49,444 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'applicationAvailability'
+2025-12-02 17:09:49,445 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration'
+2025-12-02 17:09:49,446 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration'
+2025-12-02 17:09:49,446 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'lifecycleProcessor'
+2025-12-02 17:09:49,446 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties'
+2025-12-02 17:09:49,447 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'lifecycleProcessor' via factory method to bean named 'spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties'
+2025-12-02 17:09:49,448 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration'
+2025-12-02 17:09:49,451 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties'
+2025-12-02 17:09:49,452 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration' via constructor to bean named 'spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties'
+2025-12-02 17:09:49,452 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration'
+2025-12-02 17:09:49,453 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties'
+2025-12-02 17:09:49,455 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration' via constructor to bean named 'org.springframework.context.annotation.AnnotationConfigApplicationContext@1556f2dd'
+2025-12-02 17:09:49,455 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration' via constructor to bean named 'spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties'
+2025-12-02 17:09:49,457 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'fileWatcher'
+2025-12-02 17:09:49,459 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'sslPropertiesSslBundleRegistrar'
+2025-12-02 17:09:49,459 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'sslPropertiesSslBundleRegistrar' via factory method to bean named 'fileWatcher'
+2025-12-02 17:09:49,460 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'sslBundleRegistry'
+2025-12-02 17:09:49,464 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration'
+2025-12-02 17:09:49,465 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration' via constructor to bean named 'spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties'
+2025-12-02 17:09:49,466 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'simpleAsyncTaskExecutorBuilder'
+2025-12-02 17:09:49,467 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration'
+2025-12-02 17:09:49,467 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'applicationTaskExecutorAsyncConfigurer'
+2025-12-02 17:09:49,467 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'applicationTaskExecutorAsyncConfigurer' via factory method to bean named 'org.springframework.beans.factory.support.DefaultListableBeanFactory@a10c1b5'
+2025-12-02 17:09:49,468 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration'
+2025-12-02 17:09:49,468 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration'
+2025-12-02 17:09:49,469 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration'
+2025-12-02 17:09:49,469 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'threadPoolTaskSchedulerBuilder'
+2025-12-02 17:09:49,469 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties'
+2025-12-02 17:09:49,471 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'threadPoolTaskSchedulerBuilder' via factory method to bean named 'spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties'
+2025-12-02 17:09:49,473 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration'
+2025-12-02 17:09:49,474 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Autowiring by type from bean name 'org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration' via constructor to bean named 'spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties'
+2025-12-02 17:09:49,475 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'simpleAsyncTaskSchedulerBuilder'
+2025-12-02 17:09:49,476 [main] DEBUG o.s.b.f.s.DefaultListableBeanFactory               - Creating shared instance of singleton bean 'org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration'
+2025-12-02 17:09:49,483 [main] DEBUG o.s.j.e.a.AnnotationMBeanExporter                  - Registering beans for JMX exposure on startup
+2025-12-02 17:09:49,483 [main] DEBUG o.s.j.e.a.AnnotationMBeanExporter                  - Auto-detecting user-defined JMX MBeans
+2025-12-02 17:09:49,489 [main] DEBUG o.s.c.support.DefaultLifecycleProcessor            - Starting beans in phase -2147483647
+2025-12-02 17:09:49,489 [main] DEBUG o.s.c.support.DefaultLifecycleProcessor            - Successfully started bean 'springBootLoggingLifecycle'
+2025-12-02 17:09:49,489 [main] DEBUG o.s.c.support.DefaultLifecycleProcessor            - Starting beans in phase 1073741823
+2025-12-02 17:09:49,494 [main] DEBUG o.s.b.a.l.ConditionEvaluationReportLogger          - 
+
+
+============================
+CONDITIONS EVALUATION REPORT
+============================
+
+
+Positive matches:
+-----------------
+
+   AopAutoConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.auto=true) matched (OnPropertyCondition)
+
+   AopAutoConfiguration.ClassProxyingConfiguration matched:
+      - @ConditionalOnMissingClass did not find unwanted class 'org.aspectj.weaver.Advice' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   ApplicationAvailabilityAutoConfiguration#applicationAvailability matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.availability.ApplicationAvailability; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JmxAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.jmx.export.MBeanExporter' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.jmx.enabled=true) matched (OnPropertyCondition)
+
+   JmxAutoConfiguration#mbeanExporter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.jmx.export.MBeanExporter; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   JmxAutoConfiguration#mbeanServer matched:
+      - @ConditionalOnMissingBean (types: javax.management.MBeanServer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JmxAutoConfiguration#objectNamingStrategy matched:
+      - @ConditionalOnMissingBean (types: org.springframework.jmx.export.naming.ObjectNamingStrategy; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   LifecycleAutoConfiguration#defaultLifecycleProcessor matched:
+      - @ConditionalOnMissingBean (names: lifecycleProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   PropertyPlaceholderAutoConfiguration#propertySourcesPlaceholderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.context.support.PropertySourcesPlaceholderConfigurer; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   SpringApplicationAdminJmxAutoConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.application.admin.enabled=true) matched (OnPropertyCondition)
+
+   SpringApplicationAdminJmxAutoConfiguration#springApplicationAdminRegistrar matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SslAutoConfiguration#sslBundleRegistry matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.ssl.SslBundleRegistry,org.springframework.boot.ssl.SslBundles; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor' (OnClassCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ModelCondition @ConditionalOnProperty (spring.task.execution.mode=force) did not find property 'spring.task.execution.mode'; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ExecutorBeanCondition @ConditionalOnMissingBean (types: java.util.concurrent.Executor; SearchStrategy: all) did not find any beans (TaskExecutorConfigurations.OnExecutorCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutor matched:
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.ThreadPoolTaskExecutorBuilderConfiguration#threadPoolTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskSchedulingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskScheduler' (OnClassCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.ThreadPoolTaskSchedulerBuilderConfiguration#threadPoolTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   MessageSourceAutoConfiguration:
+      Did not match:
+         - ResourceBundle did not find bundle with basename messages (MessageSourceAutoConfiguration.ResourceBundleCondition)
+
+   ProjectInfoAutoConfiguration#buildProperties:
+      Did not match:
+         - @ConditionalOnResource did not find resource '${spring.info.build.location:classpath:META-INF/build-info.properties}' (OnResourceCondition)
+
+   ProjectInfoAutoConfiguration#gitProperties:
+      Did not match:
+         - GitResource did not find git info at classpath:git.properties (ProjectInfoAutoConfiguration.GitResourceAvailableCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerWrapperConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans of type org.springframework.scheduling.annotation.AsyncConfigurer (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder' simpleAsyncTaskExecutorBuilder (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutorVirtualThreads:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   TaskSchedulingAutoConfiguration#scheduledBeanLazyInitializationExcludeFilter:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.scheduling.config.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder' simpleAsyncTaskSchedulerBuilder (OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.scheduling.config.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration
+
+    org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration
+
+    org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration
+
+    org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration
+
+
+
+2025-12-02 17:09:49,498 [main] INFO  com.arunit.Application                             - Started Application in 0.886 seconds (process running for 1.85)
+2025-12-02 17:09:49,500 [main] DEBUG o.s.b.a.ApplicationAvailabilityBean                - Application availability state LivenessState changed to CORRECT
+2025-12-02 17:09:49,502 [main] DEBUG o.s.b.a.ApplicationAvailabilityBean                - Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+2025-12-02 17:09:49,503 [main] DEBUG com.arunit.service.LoggerService                   - this is Debug msg
+2025-12-02 17:09:49,503 [main] INFO  com.arunit.service.LoggerService                   - this is info msg
+2025-12-02 17:09:49,503 [main] WARN  com.arunit.service.LoggerService                   - this is info Warn msg
+2025-12-02 17:09:49,503 [main] ERROR com.arunit.service.LoggerService                   - this is info error msg
+2025-12-02 17:09:49,503 [main] INFO  com.arunit.service.ReportService                   - Method started
+2025-12-02 17:09:49,503 [main] ERROR com.arunit.service.ReportService                   - / by zero
+2025-12-02 17:09:49,503 [main] INFO  com.arunit.service.ReportService                   - Method Ended
+2025-12-02 17:09:49,513 [SpringApplicationShutdownHook] DEBUG o.s.c.a.AnnotationConfigApplicationContext         - Closing org.springframework.context.annotation.AnnotationConfigApplicationContext@1556f2dd, started on Tue Dec 02 17:09:49 IST 2025
+2025-12-02 17:09:49,515 [SpringApplicationShutdownHook] DEBUG o.s.c.support.DefaultLifecycleProcessor            - Stopping beans in phase 1073741823
+2025-12-02 17:09:49,516 [SpringApplicationShutdownHook] DEBUG o.s.c.support.DefaultLifecycleProcessor            - Bean 'applicationTaskExecutor' completed its stop procedure
+2025-12-02 17:09:49,516 [SpringApplicationShutdownHook] DEBUG o.s.c.support.DefaultLifecycleProcessor            - Stopping beans in phase -2147483647
+2025-12-02 17:09:49,516 [SpringApplicationShutdownHook] DEBUG o.s.c.support.DefaultLifecycleProcessor            - Bean 'springBootLoggingLifecycle' completed its stop procedure
+2025-12-02 17:09:49,516 [SpringApplicationShutdownHook] DEBUG o.s.j.e.a.AnnotationMBeanExporter                  - Unregistering JMX-exposed beans on shutdown
+2025-12-02 17:09:49,517 [SpringApplicationShutdownHook] DEBUG o.s.s.concurrent.ThreadPoolTaskExecutor            - Shutting down ExecutorService 'applicationTaskExecutor'
